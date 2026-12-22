@@ -13,14 +13,14 @@
 
 .post-back {
   display: inline-flex; align-items: center; gap: 0.5rem;
-  font-family: var(--font-body); font-size: 0.78rem; font-style: italic;
+  font-family: var(--font-body); font-size: 0.98rem; font-style: italic;
   color: var(--text-dim); letter-spacing: 0.08em;
   margin-bottom: 1.75rem; transition: color 0.2s;
 }
 .post-back:hover { color: var(--forest4); }
 
 .post-eyebrow {
-  font-family: var(--font-body); font-size: 0.7rem; font-style: italic;
+  font-family: var(--font-body); font-size: 0.92rem; font-style: italic;
   color: var(--forest4); letter-spacing: 0.16em;
   margin-bottom: 1rem;
   display: flex; align-items: center; gap: 0.6rem;
@@ -37,11 +37,11 @@
 
 .post-meta {
   display: flex; align-items: center; gap: 0.6rem;
-  font-family: var(--font-body); font-size: 0.78rem; font-style: italic; color: var(--text-dim);
+  font-family: var(--font-body); font-size: 1rem; font-style: italic; color: var(--text-dim);
 }
 .post-dot { color: var(--border-hi); }
 .post-category {
-  color: var(--wine2); font-style: italic; font-size: 0.72rem;
+  color: var(--wine-text); font-style: italic; font-size: 0.95rem;
   letter-spacing: 0.08em; font-family: var(--font-body);
 }
 
@@ -114,7 +114,7 @@ blockquote p, blockquote {
   color: var(--text-body); line-height: 1.7; margin-top: 1.5rem;
 }
 .post-note strong {
-  color: var(--wine2); font-style: normal; font-size: 0.7rem; letter-spacing: 0.12em;
+  color: var(--wine-text); font-style: normal; font-size: 0.88rem; letter-spacing: 0.12em;
   font-family: var(--font-body); font-weight: 500; display: block; margin-bottom: 4px;
 }
 

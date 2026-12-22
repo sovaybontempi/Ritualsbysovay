@@ -15,7 +15,7 @@
 
   --text:         #e2d5b8;
   --text-mid:     #c8bc9e;
-  --text-dim:     #7a6e50;
+  --text-dim:     #a89a7a;
   --text-body:    #c8bc9e;
 
   --gold:         #c4913a;
@@ -27,6 +27,7 @@
   --wine2:        #9e2840;
   --wine3:        #c85070;
   --wine-faint:   #150608;
+  --wine-text:    #c85070;
 
   --forest:       #1e3a18;
   --forest2:      #3a6428;
@@ -60,7 +61,7 @@ html.light {
 
   --text:         #1a1410;
   --text-mid:     #3a2e1e;
-  --text-dim:     #7a6a4a;
+  --text-dim:     #5e5038;
   --text-body:    #2e2418;
 
   --gold:         #8a5e14;
@@ -72,6 +73,7 @@ html.light {
   --wine2:        #b03050;
   --wine3:        #c85070;
   --wine-faint:   #f5e8ec;
+  --wine-text:    #b03050;
 
   --forest:       #2a5020;
   --forest2:      #4a7a30;
@@ -122,7 +124,7 @@ a { color: inherit; text-decoration: none; }
 }
 .nav-logo-by {
   font-family: var(--font-body);
-  font-size: 0.6rem; font-style: italic;
+  font-size: 0.72rem; font-style: italic;
   color: var(--text-dim); letter-spacing: 0.22em; text-align: center;
   display: flex; align-items: center; gap: 0.4rem;
 }
@@ -143,7 +145,7 @@ a { color: inherit; text-decoration: none; }
 .nav-links { display: flex; gap: 2.25rem; list-style: none; }
 .nav-links a {
   font-family: var(--font-body);
-  font-size: 0.84rem; font-style: italic;
+  font-size: 1.05rem; font-style: italic;
   color: var(--text-dim); letter-spacing: 0.05em; transition: color 0.2s;
 }
 .nav-links a:hover { color: var(--forest4); }
@@ -188,7 +190,7 @@ a { color: inherit; text-decoration: none; }
 .nav-drawer-links li { border-bottom: 1px solid var(--border); }
 .nav-drawer-links a {
   display: block; padding: 1rem 0;
-  font-family: var(--font-body); font-size: 0.92rem; font-style: italic;
+  font-family: var(--font-body); font-size: 1.15rem; font-style: italic;
   color: var(--text-mid); letter-spacing: 0.06em; transition: color 0.2s;
 }
 .nav-drawer-links a:hover { color: var(--forest4); }
@@ -234,7 +236,7 @@ a { color: inherit; text-decoration: none; }
 }
 
 .hero-eyebrow {
-  font-family: var(--font-body); font-size: 0.72rem; font-style: italic;
+  font-family: var(--font-body); font-size: 0.95rem; font-style: italic;
   letter-spacing: 0.18em; color: var(--forest4); margin-bottom: 1.75rem;
   display: flex; align-items: center; gap: 0.75rem;
 }
@@ -247,7 +249,7 @@ a { color: inherit; text-decoration: none; }
   -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
 }
 .hero-title-by {
-  font-family: var(--font-body); font-size: 0.85rem; font-style: italic;
+  font-family: var(--font-body); font-size: 1rem; font-style: italic;
   color: var(--text-dim); letter-spacing: 0.22em;
   display: flex; align-items: center; gap: 0.6rem;
   margin: 0.4rem 0; padding-left: 0.2rem;
@@ -304,7 +306,7 @@ a { color: inherit; text-decoration: none; }
   border: 1px solid var(--border-mid); border-radius: var(--radius-card);
   padding: 0.6rem 0.9rem;
   font-family: var(--font-body); font-style: italic;
-  font-size: 0.76rem; color: var(--text-dim);
+  font-size: 0.95rem; color: var(--text-dim);
   display: flex; align-items: center; gap: 0.5rem;
 }
 .img-tag::before { content: '✦'; color: var(--forest2); font-size: 0.45rem; font-style: normal; }
@@ -316,7 +318,7 @@ a { color: inherit; text-decoration: none; }
 .btn-primary {
   background: var(--wine); color: var(--text); border: 1px solid var(--wine2);
   padding: 0.82rem 1.9rem; border-radius: var(--radius-pill);
-  font-family: var(--font-body); font-size: 0.88rem; font-style: italic;
+  font-family: var(--font-body); font-size: 1.05rem; font-style: italic;
   letter-spacing: 0.08em; cursor: pointer; display: inline-block; transition: background 0.2s;
 }
 .btn-primary:hover { background: var(--wine2); }
@@ -324,7 +326,7 @@ a { color: inherit; text-decoration: none; }
 .btn-ghost {
   background: transparent; color: var(--forest4); border: 1px solid var(--forest2);
   padding: 0.82rem 1.9rem; border-radius: var(--radius-pill);
-  font-family: var(--font-body); font-size: 0.88rem; font-style: italic;
+  font-family: var(--font-body); font-size: 1.05rem; font-style: italic;
   letter-spacing: 0.08em; cursor: pointer; display: inline-block; transition: all 0.2s;
 }
 .btn-ghost:hover { background: var(--forest-faint); border-color: var(--forest4); }
@@ -333,7 +335,7 @@ a { color: inherit; text-decoration: none; }
   display: inline-flex; align-items: center; gap: 10px;
   background: var(--wine); color: var(--text); border: 1px solid var(--wine2);
   border-radius: var(--radius-pill); padding: 0.9rem 2rem;
-  font-family: var(--font-body); font-size: 0.88rem; font-style: italic;
+  font-family: var(--font-body); font-size: 1.05rem; font-style: italic;
   letter-spacing: 0.06em; cursor: pointer; transition: background 0.2s;
 }
 .btn-email:hover { background: var(--wine2); }
@@ -365,7 +367,7 @@ a { color: inherit; text-decoration: none; }
 }
 
 .section-label {
-  font-family: var(--font-body); font-size: 0.7rem; font-style: italic;
+  font-family: var(--font-body); font-size: 0.92rem; font-style: italic;
   letter-spacing: 0.18em; color: var(--forest4); margin-bottom: 0.8rem;
   display: flex; align-items: center; gap: 0.75rem;
 }
@@ -406,8 +408,8 @@ a { color: inherit; text-decoration: none; }
   background: rgba(7,9,10,0.88); backdrop-filter: blur(8px);
   border: 1px solid var(--border-mid); border-radius: var(--radius-card); padding: 0.85rem 1.1rem;
 }
-.about-badge-name { font-family: var(--font-body); font-size: 1.15rem; font-style: italic; color: var(--wine2); margin-bottom: 3px; }
-.about-badge p { color: var(--text-dim); font-size: 0.78rem; font-style: italic; font-family: var(--font-body); }
+.about-badge-name { font-family: var(--font-body); font-size: 1.15rem; font-style: italic; color: var(--wine-text); margin-bottom: 3px; }
+.about-badge p { color: var(--text-dim); font-size: 0.98rem; font-style: italic; font-family: var(--font-body); }
 
 .about-text .tagline {
   font-family: var(--font-body); font-style: italic; font-size: 1.15rem;
@@ -460,12 +462,12 @@ a { color: inherit; text-decoration: none; }
 }
 
 .grimoire-card-body { padding: 1.25rem 1.35rem 1.5rem; display: flex; flex-direction: column; gap: 0.5rem; flex: 1; }
-.grimoire-card-date { font-family: var(--font-body); font-size: 0.7rem; font-style: italic; color: var(--forest4); letter-spacing: 0.08em; }
-.grimoire-card h3 { font-family: var(--font-display); font-size: 1.15rem; font-weight: 400; color: var(--text); line-height: 1.3; }
+.grimoire-card-date { font-family: var(--font-body); font-size: 0.92rem; font-style: italic; color: var(--forest4); letter-spacing: 0.08em; }
+.grimoire-card h3 { font-family: var(--font-display); font-size: 1.4rem; font-weight: 400; color: var(--text); line-height: 1.3; }
 .grimoire-card p { font-family: var(--font-body); font-size: 1.14rem; font-style: normal; color: var(--text-body); line-height: 1.75; font-weight: 400; flex: 1; }
 .grimoire-card-link {
-  font-family: var(--font-body); font-size: 0.76rem; font-style: italic;
-  color: var(--wine2); margin-top: 0.5rem; transition: color 0.2s;
+  font-family: var(--font-body); font-size: 0.98rem; font-style: italic;
+  color: var(--wine-text); margin-top: 0.5rem; transition: color 0.2s;
   display: flex; align-items: center; gap: 0.4rem;
 }
 .grimoire-card-link::before { content: '✦'; font-size: 0.42rem; font-style: normal; color: var(--forest2); }
@@ -486,15 +488,15 @@ a { color: inherit; text-decoration: none; }
 .event-item:hover { background: var(--bg-raised); }
 
 .event-date { text-align: center; border-right: 1px solid var(--border); padding-right: 1.5rem; }
-.event-month { font-family: var(--font-body); font-size: 0.62rem; font-style: italic; color: var(--forest4); letter-spacing: 0.12em; margin-bottom: 2px; }
+.event-month { font-family: var(--font-body); font-size: 0.82rem; font-style: italic; color: var(--forest4); letter-spacing: 0.12em; margin-bottom: 2px; }
 .event-day { font-family: var(--font-display); font-size: 2rem; font-style: italic; color: var(--text); line-height: 1; }
 
 .event-name { font-family: var(--font-display); font-size: 1.1rem; font-weight: 400; color: var(--text); margin-bottom: 4px; }
-.event-meta { font-family: var(--font-body); font-size: 0.74rem; font-style: italic; color: var(--forest4); letter-spacing: 0.05em; margin-bottom: 5px; }
+.event-meta { font-family: var(--font-body); font-size: 0.95rem; font-style: italic; color: var(--forest4); letter-spacing: 0.05em; margin-bottom: 5px; }
 .event-desc { font-family: var(--font-body); font-size: 1.08rem; font-style: normal; color: var(--text-body); font-weight: 400; line-height: 1.6; }
 
 .event-rsvp {
-  font-family: var(--font-body); font-size: 0.76rem; font-style: italic; color: var(--wine2);
+  font-family: var(--font-body); font-size: 0.98rem; font-style: italic; color: var(--wine-text);
   border: 1px solid var(--border-mid); padding: 0.5rem 1rem; border-radius: var(--radius-pill);
   letter-spacing: 0.06em; white-space: nowrap; transition: all 0.2s;
 }
@@ -543,18 +545,18 @@ html.light .join-section {
 .footer-logo-sovay { font-family: var(--font-body); font-size: 0.85rem; font-style: italic; color: var(--wine2); letter-spacing: 0.04em; }
 
 .footer-links { display: flex; gap: 1.75rem; list-style: none; }
-.footer-links a { font-family: var(--font-body); font-size: 0.76rem; font-style: italic; color: var(--text-dim); letter-spacing: 0.06em; transition: color 0.2s; }
+.footer-links a { font-family: var(--font-body); font-size: 0.98rem; font-style: italic; color: var(--text-dim); letter-spacing: 0.06em; transition: color 0.2s; }
 .footer-links a:hover { color: var(--forest4); }
 
-.footer p { font-family: var(--font-body); font-size: 0.74rem; font-style: italic; color: var(--text-dim); }
-.footer-bottom { width: 100%; border-top: 1px solid var(--border); padding-top: 0.85rem; margin-top: 0.25rem; font-family: var(--font-body); font-size: 0.68rem; font-style: italic; color: var(--text-dim); text-align: center; letter-spacing: 0.06em; }
+.footer p { font-family: var(--font-body); font-size: 0.95rem; font-style: italic; color: var(--text-dim); }
+.footer-bottom { width: 100%; border-top: 1px solid var(--border); padding-top: 0.85rem; margin-top: 0.25rem; font-family: var(--font-body); font-size: 0.88rem; font-style: italic; color: var(--text-dim); text-align: center; letter-spacing: 0.06em; }
 
 .section-end-rule { display: flex; align-items: center; gap: 0.75rem; padding: 2.5rem 0 0; justify-content: center; }
 .ser-line { width: 50px; height: 1px; background: var(--border-hi); }
 .ser-dot-gold  { width: 5px; height: 5px; transform: rotate(45deg); background: var(--gold-dim); }
 .ser-dot-wine  { width: 5px; height: 5px; transform: rotate(45deg); background: var(--wine); }
 .ser-dot-green { width: 5px; height: 5px; transform: rotate(45deg); background: var(--forest2); }
-.ser-text { font-family: var(--font-body); font-size: 0.65rem; font-style: italic; letter-spacing: 0.16em; color: var(--text-dim); padding: 0 0.5rem; }
+.ser-text { font-family: var(--font-body); font-size: 0.85rem; font-style: italic; letter-spacing: 0.16em; color: var(--text-dim); padding: 0 0.5rem; }
 
 
 /* =============================================================
@@ -584,7 +586,7 @@ html.light .join-section {
 .event-detail-body { padding: 2rem 2.25rem 2.25rem; }
 
 .event-detail-eyebrow {
-  font-family: var(--font-body); font-size: 0.7rem; font-style: italic;
+  font-family: var(--font-body); font-size: 0.92rem; font-style: italic;
   color: var(--forest4); letter-spacing: 0.16em; margin-bottom: 0.85rem;
   display: flex; align-items: center; gap: 0.6rem;
 }
@@ -596,8 +598,8 @@ html.light .join-section {
 }
 
 .event-detail-meta {
-  font-family: var(--font-body); font-size: 0.85rem; font-style: italic;
-  color: var(--wine2); letter-spacing: 0.04em; margin-bottom: 1.25rem;
+  font-family: var(--font-body); font-size: 1.02rem; font-style: italic;
+  color: var(--wine-text); letter-spacing: 0.04em; margin-bottom: 1.25rem;
 }
 
 .event-detail-card p {
@@ -616,7 +618,7 @@ html.light .join-section {
   color: var(--text-body); line-height: 1.7;
 }
 .event-detail-note strong {
-  color: var(--forest4); font-style: normal; font-size: 0.68rem; letter-spacing: 0.12em;
+  color: var(--forest4); font-style: normal; font-size: 0.85rem; letter-spacing: 0.12em;
   font-family: var(--font-body); font-weight: 500; display: block; margin-bottom: 4px;
 }
 
