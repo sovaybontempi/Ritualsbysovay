@@ -7,6 +7,8 @@ ritualsbysovay/
 ├── index.html          ← main homepage
 ├── styles.css          ← all site styles
 ├── post-styles.css     ← additional styles for post pages only
+├── witchscript.js      ← witchscript on/off button for grimoire text
+├── fonts/              ← witchscript font files (woff2)
 ├── post-template.html  ← copy this to create each grimoire entry
 ├── posts/              ← create this folder, put post pages here
 │   └── your-post.html  ← renamed copies of post-template.html
@@ -28,6 +30,10 @@ ritualsbysovay/
 4. Add a matching image to `images/` (e.g. `images/post-7.jpeg`)
 5. Back in `index.html`, duplicate one of the `.grimoire-card` blocks in the grimoire section
 6. Update the `href`, image `src`, date, title, and excerpt on the new card
+
+### Witchscript
+
+Grimoire entries show in Sovay's own witchscript font (`fonts/`) by default: the post title and body on every post page, and the title and excerpt on every `.grimoire-card`. The "Aa" button next to the light/dark toggle (from `witchscript.js`) switches them to the regular site font and remembers the choice. Nothing extra is needed for a new post or card, as long as the post page keeps the `<script src="../witchscript.js"></script>` line from `post-template.html`. The styles live under "WITCHSCRIPT GRIMOIRE TEXT" in `styles.css`.
 
 ---
 

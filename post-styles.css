@@ -134,3 +134,10 @@ blockquote p, blockquote {
   .post-header { padding: 2.5rem var(--section-pad-h) 2rem; }
   .post-body { padding: 2.5rem var(--section-pad-h) 2rem; }
 }
+
+
+/* --- NAV ORNAMENT ---
+   The centred ✦ line overlaps the nav links on post pages (the
+   right-hand buttons push the links toward the middle), so it is
+   hidden here, the same as on the homepage. */
+.nav-center { display: none; }
